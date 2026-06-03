@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sudhakar's Personal Portfolio
 
 A modern, fully responsive personal portfolio website for an MCA student with dark/light mode toggle, smooth animations, and beautiful UI components.
@@ -348,3 +349,6 @@ If you find this portfolio template helpful, please consider:
 **Created with ❤️ for aspiring developers**
 
 *Happy coding! Build amazing things! 🚀*
+=======
+# portfolio
+>>>>>>> e7c46a9374a11d1d53b25561d8db7cf982f51229
